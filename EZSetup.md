@@ -1,0 +1,1 @@
+**EZSetup** is a customized _Django_ server that runs on Sabrina virtual WiFi network during setup. Using **EZSetup**, you can learn about Sabrina, and you can connect _Companion_ to your WiFi.
